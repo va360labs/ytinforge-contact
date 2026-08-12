@@ -1,0 +1,10 @@
+node_modules
+dist
+.git
+.gitignore
+.insforge
+.env
+.env.local
+.env*.local
+migrations
+AGENTS.md
